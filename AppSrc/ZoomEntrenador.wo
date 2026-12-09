@@ -7,6 +7,7 @@ Use cWebPanel.pkg
 Use cWebMenuGroup.pkg
 Use cWebMenuItem.pkg
 Use cWebForm.pkg
+Use cWebButton.pkg
 
 Use cligaDataDictionary.dd
 Use cequipoDataDictionary.dd
@@ -64,7 +65,7 @@ Object oZoomEntrenador is a cWebView
             Set psLabel to "Apellido"
         End_Object 
 
-        Object oentrenadorNacionalidad is a cWebForm
+        Object oentrenadorNacionalidad is a cWebCombo
             Entry_Item entrenador.Nacionalidad
             Set piColumnSpan to 10
             Set piColumnIndex to 0
@@ -87,6 +88,18 @@ Object oZoomEntrenador is a cWebView
                 Send NavigatePath
             End_Procedure
         End_Object 
+        
+        Object oBotonDespedir is a cWebButton
+            Set psCaption to "Despedir"
+            Set piColumnSpan to 3
+            
+            Procedure OnClick
+               Move 0 to entrenador.EquipoID
+               Set_Attribute DF_FIELD_IS_NULL of entrenador.File_Number 5 to True
+               Send Request_Save
+               Send RefreshRecord
+            End_Procedure
+        End_Object
     End_Object 
 
     Object oActionGroup is a cWebMenuGroup
