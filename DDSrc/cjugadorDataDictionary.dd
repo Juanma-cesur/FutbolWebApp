@@ -24,6 +24,11 @@ Class cjugadorDataDictionary is a DataDictionary
         Set Field_Option Field jugador.Apellido DD_DISPLAYONLY to True
         Set Field_Option Field jugador.Nombre DD_REQUIRED to True
         Set Field_Option Field jugador.Apellido DD_REQUIRED to True
+        
+        Object oNacionalidadTable is a CodeValidationTable
+            Set Type_Value to "NACIONALID"
+        End_Object
+        
         Set Field_Value_Table Field jugador.Nacionalidad to oNacionalidadTable
 
     End_Procedure

@@ -74,7 +74,7 @@ Object oZoomEntrenador is a cWebView
         End_Object 
 
         Object oequipoID is a cWebForm
-            Entry_Item equipo.ID
+            Entry_Item entrenador.EquipoID
             Set piColumnSpan to 3
             Set piColumnIndex to 0
             Set peLabelPosition to lpTop
@@ -82,7 +82,7 @@ Object oZoomEntrenador is a cWebView
             Set pbPromptButton to True
 
 // ToDo: Fill in the from-child parent Select view object name for navigate forward
-//            WebRegisterPath ntNavigateForward oSelectView
+            WebRegisterPath ntNavigateForward oSelectEquipo
 
             Procedure OnPrompt
                 Send NavigatePath
@@ -94,10 +94,9 @@ Object oZoomEntrenador is a cWebView
             Set piColumnSpan to 3
             
             Procedure OnClick
-               Move 0 to entrenador.EquipoID
-               Set_Attribute DF_FIELD_IS_NULL of entrenador.File_Number 5 to True
-               Send Request_Save
-               Send RefreshRecord
+               Send Clear of oequipo_DD
+               Set Field_Changed_Value of oentrenador_DD Field entrenador.EquipoID to 0
+               Send Request_Save of oentrenador_DD
             End_Procedure
         End_Object
     End_Object 
