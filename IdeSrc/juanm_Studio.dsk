@@ -7,7 +7,7 @@ GroupCount=1
 HorizontalGroups=1
 [TabGroup0]
 GroupSize=40
-SelectedTab=14
+SelectedTab=9
 [Window0]
 Filename=Workspace Dashboard
 ViewType=101
@@ -140,6 +140,17 @@ CursorColumn=0
 TabIndex=12
 TabGroup=0
 [Window12]
+Filename=C:\DataFlex Projects\FutbolWebApp\DDSrc\cjugadorDataDictionary.dd
+ViewType=1
+Top=26
+Left=0
+Bottom=548
+Right=1317
+CursorLine=28
+CursorColumn=41
+TabIndex=13
+TabGroup=0
+[Window13]
 Filename=C:\DataFlex Projects\FutbolWebApp\DDSrc\cligaDataDictionary.dd
 ViewType=1
 Top=26
@@ -150,7 +161,18 @@ CursorLine=23
 CursorColumn=58
 TabIndex=15
 TabGroup=0
-[Window13]
+[Window14]
+Filename=C:\DataFlex Projects\FutbolWebApp\DDSrc\cequipoDataDictionary.dd
+ViewType=1
+Top=26
+Left=0
+Bottom=548
+Right=1317
+CursorLine=24
+CursorColumn=63
+TabIndex=16
+TabGroup=0
+[Window15]
 Filename=C:\DataFlex Projects\FutbolWebApp\DDSrc\cposicionDataDictionary.dd
 ViewType=1
 Top=26
@@ -160,28 +182,6 @@ Right=1317
 CursorLine=20
 CursorColumn=61
 TabIndex=17
-TabGroup=0
-[Window14]
-Filename=C:\Program Files\DataFlex 25.0\Pkg\Ddvaltbl.pkg
-ViewType=1
-Top=26
-Left=0
-Bottom=548
-Right=1317
-CursorLine=55
-CursorColumn=0
-TabIndex=21
-TabGroup=0
-[Window15]
-Filename=C:\DataFlex Projects\FutbolWebApp\DDSrc\cjugadorDataDictionary.dd
-ViewType=1
-Top=26
-Left=0
-Bottom=548
-Right=1317
-CursorLine=28
-CursorColumn=41
-TabIndex=13
 TabGroup=0
 [Window16]
 Filename=CodeMast
@@ -193,15 +193,6 @@ Right=1317
 TabIndex=18
 TabGroup=0
 [Window17]
-Filename=CodeType
-ViewType=5
-Top=26
-Left=0
-Bottom=548
-Right=1317
-TabIndex=20
-TabGroup=0
-[Window18]
 Filename=CodeMast
 ViewType=5
 Top=26
@@ -210,36 +201,45 @@ Bottom=548
 Right=1317
 TabIndex=19
 TabGroup=0
+[Window18]
+Filename=CodeType
+ViewType=5
+Top=26
+Left=0
+Bottom=548
+Right=1317
+TabIndex=20
+TabGroup=0
 [Window19]
-Filename=C:\DataFlex Projects\FutbolWebApp\DDSrc\cequipoDataDictionary.dd
+Filename=C:\Program Files\DataFlex 25.0\Pkg\Ddvaltbl.pkg
 ViewType=1
 Top=26
 Left=0
 Bottom=548
 Right=1317
-CursorLine=24
-CursorColumn=63
-TabIndex=16
+CursorLine=55
+CursorColumn=0
+TabIndex=21
 TabGroup=0
 [Window20]
-Filename=C:\DataFlex Projects\FutbolWebApp\AppSrc\ZoomEntrenador.wo
-ViewType=1
-Top=26
-Left=0
-Bottom=548
-Right=1317
-CursorLine=81
-CursorColumn=38
-TabIndex=9
-TabGroup=0
-[Window21]
 Filename=C:\DataFlex Projects\FutbolWebApp\DDSrc\centrenadorDataDictionary.dd
 ViewType=1
 Top=26
 Left=0
 Bottom=548
 Right=1317
-CursorLine=39
-CursorColumn=0
+CursorLine=34
+CursorColumn=78
 TabIndex=14
+TabGroup=0
+[Window21]
+Filename=C:\DataFlex Projects\FutbolWebApp\AppSrc\ZoomEntrenador.wo
+ViewType=1
+Top=26
+Left=0
+Bottom=548
+Right=1317
+CursorLine=84
+CursorColumn=59
+TabIndex=9
 TabGroup=0
