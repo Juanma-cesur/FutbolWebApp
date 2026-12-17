@@ -106,7 +106,14 @@ Object oSelectJugadorPosicion is a cWebView
         //      Send NavigateForward of oSelectChildView Self
         //    Note: Do not forget to register the forward navigation paths using WebRegisterPath
         Procedure OnRowClick String sRowID
+            Integer iID
+            Integer iJugador
+            Integer iPosicion
 
+            Get Field_Current_Value of ojugadorposicion_DD Field jugadorposicion.ID to iID
+            Get Field_Current_Value of ojugadorposicion_DD Field jugadorposicion.JugadorID to iJugador
+            Get Field_Current_Value of ojugadorposicion_DD Field jugadorposicion.PosicionID to iPosicion
+          
             // If this view is being used in multiple contexts, you may need a block of code
             // like this to handle different types of navigation
             tWebNavigateData NavigateData
@@ -192,7 +199,36 @@ Object oSelectJugadorPosicion is a cWebView
             Send Request_Save of ojugadorposicion_DD
             Send GridRefresh of oList
         End_Procedure
-     End_Object
+    End_Object
+    
+    Object oBotonBorrarPosicion is a cWebButton
+        Set psCaption to "Borrar Posicion"
+        Set piColumnSpan to 3
+        Set piColumnIndex to 3
+        Procedure OnClick
+            Integer iRegistro
+            Integer iJugador
+            Integer iJugadorActual
+            
+            Get Field_Current_Value of ojugadorposicion_DD Field jugadorposicion.ID to iRegistro
+            Get Field_Current_Value of ojugadorposicion_DD Field jugadorposicion.JugadorID to iJugador
+            Get Field_Current_Value of ojugador_DD Field jugador.ID to iJugadorActual
+            
+            If (iRegistro = 0) Begin
+                Send Info_Box "Selecciona una posicion para borrar"
+                Procedure_Return
+            End
+            
+            If (iJugador <> iJugadorActual) Begin
+                Send Info_Box "La posicion no pertenece al jugador actual"
+                Procedure_Return
+            End
+            
+            Send Request_Delete of ojugadorposicion_DD
+            Send RefreshListFromDD of oList
+                                
+        End_Procedure
+    End_Object
 
     // add action menu items here
     
@@ -291,5 +327,4 @@ Object oSelectJugadorPosicion is a cWebView
         Case End
         
     End_Procedure
-
 End_Object
