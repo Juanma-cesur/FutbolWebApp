@@ -1,0 +1,27 @@
+﻿Use cWebView.pkg
+Use cWebPanel.pkg
+Use cWebForm.pkg 
+Use cWebFileUploadButton.pkg
+
+Object oSubirFiles is a cWebView
+    Set piWidth to 700
+    Set psCaption to "SubirFiles"
+
+    // Your DDO structure will go here
+
+    Object oWebMainPanel is a cWebPanel
+        Set piColumnCount to 12
+        
+        Object oBotonSubirPDF is a cWebFileUploadButton
+            Set psCaption to "Subir PDF"
+            Set piColumnSpan to 4
+            Set pbMultiFile to False
+        End_Object
+        
+        // place controls here
+        // Your view will grow as controls are added
+        
+       
+    End_Object 
+
+End_Object
